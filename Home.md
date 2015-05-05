@@ -106,8 +106,8 @@ Agnicure
 License
 Readme
 
-Files:
-Ino files are sketch files for MCUs
-“C, H” are standard C, C++ files
-“Java” are Java Source Files
+### Files:
+* Ino files are sketch files for MCUs
+* “C, H” are standard C, C++ files
+* “Java” are Java Source Files
 
