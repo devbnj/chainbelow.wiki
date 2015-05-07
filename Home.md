@@ -102,6 +102,15 @@ Agnicure
 		+ MSP432 Launchpad and Sparkfun AD8232
 		+ MSP430 Launchpad and Sparkfun AD8232
 		+ MSP430-5969 Launchpad and BM080
+	+ drivers
+		+ arduino
+		+ launchpad
+	+ install
+		+ Product
+			+ Nimbus_Mega
+			+ Nimbus_Due
+			+ Nimbus_CC
+			+ Nimbus_MSP
 
 License
 Readme
