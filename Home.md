@@ -115,6 +115,8 @@ Agnicure
 License
 Readme
 
+> To use Agnicure Nimbus Products you will need to have the USB drivers installed. The drivers allow your PC to interact with Nimbus through a serial COM port when it is connected.
+
 ### Files:
 * Ino files are sketch files for MCUs
 * “C, H” are standard C, C++ files
